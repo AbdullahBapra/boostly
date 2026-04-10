@@ -13,37 +13,37 @@ const featureList: FeaturesProps[] = [
     icon: "TabletSmartphone",
     title: "Mobile Friendly",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, consectetur.",
+      "Manage your entire business from your phone. Every dashboard, report, and workflow is fully responsive and touch-optimized.",
   },
   {
     icon: "BadgeCheck",
     title: "Social Proof",
     description:
-      "Lorem ipsum dolor sit amet consectetur. Natus consectetur, odio ea accusamus aperiam.",
+      "Embed testimonials, star ratings, and live user counts in one click. Let your results do the selling for you.",
   },
   {
     icon: "Goal",
     title: "Targeted Content",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. odio ea accusamus aperiam.",
+      "Show the right message to the right audience using smart segmentation. Personalize every touchpoint without writing a line of code.",
   },
   {
     icon: "PictureInPicture",
     title: "Strong Visuals",
     description:
-      "Lorem elit. A odio velit cum aliquam. Natus consectetur dolores, odio ea accusamus aperiam.",
+      "Beautiful, designer-built templates ready to launch. Customize colors, fonts, and layouts in minutes — no design skills needed.",
   },
   {
     icon: "MousePointerClick",
     title: "Clear CTA",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing. odio ea accusamus consectetur.",
+      "Conversion-optimized buttons and call-to-action flows are already built in, tested, and ready to drive action from day one.",
   },
   {
     icon: "Newspaper",
-    title: "Clear Headline",
+    title: "AI Headline Generator",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur.",
+      "Struggling with copy? Boostly's AI suggests high-converting headlines tailored to your audience and campaign goal.",
   },
 ];
 
@@ -59,9 +59,9 @@ export const FeaturesSection = () => {
       </h2>
 
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem
-        fugiat, odit similique quasi sint reiciendis quidem iure veritatis optio
-        facere tenetur.
+        Boostly is built for founders, marketers, and small teams who are tired
+        of complexity. Every feature is designed to save you time and drive real,
+        measurable results.
       </h3>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

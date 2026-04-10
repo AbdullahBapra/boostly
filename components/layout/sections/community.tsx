@@ -20,7 +20,7 @@ export const CommunitySection = () => {
                 <DiscordIcon />
                 <div>
                   Ready to join this
-                  <span className="text-transparent pl-2 bg-gradient-to-r from-[#D247BF] to-primary bg-clip-text">
+                  <span className="text-transparent pl-2 bg-gradient-to-r from-[#d26e47] to-primary bg-clip-text">
                     Community?
                   </span>
                 </div>
@@ -28,7 +28,7 @@ export const CommunitySection = () => {
             </CardHeader>
             <CardContent className="lg:w-[80%] text-xl text-muted-foreground">
               Join our vibrant Discord community! Connect, share, and grow with
-              like-minded enthusiasts. Click to dive in! 🚀
+              like-minded enthusiasts. Click to dive in! 
             </CardContent>
 
             <CardFooter>

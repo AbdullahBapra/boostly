@@ -19,23 +19,25 @@ const serviceList: ServiceProps[] = [
   {
     title: "Custom Domain Integration",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit adipisicing.",
+      "Connect your brand's domain in seconds. SSL certificates included and auto-renewed — no technical setup required.",
     pro: 0,
   },
   {
     title: "Social Media Integrations",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae, dicta.",
+      "Schedule posts, track engagement, and auto-reply across all major platforms from a single Boostly dashboard.",
     pro: 0,
   },
   {
     title: "Email Marketing Integrations",
-    description: "Lorem dolor sit amet adipisicing.",
+    description:
+      "Sync seamlessly with Mailchimp, ConvertKit, and more. Trigger automated campaigns based on user actions in real time.",
     pro: 0,
   },
   {
     title: "SEO Optimization",
-    description: "Lorem ipsum dolor sit amet consectetur.",
+    description:
+      "Keyword tracking, meta tag management, and auto-generated sitemaps to help you rank higher and get found faster.",
     pro: 1,
   },
 ];
@@ -51,8 +53,8 @@ export const ServicesSection = () => {
         Grow Your Business
       </h2>
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-        From marketing and sales to operations and strategy, we have the
-        expertise to help you achieve your goals.
+        From marketing and analytics to integrations and SEO, Boostly gives you
+        every tool you need to scale — all in one place.
       </h3>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 

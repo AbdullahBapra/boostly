@@ -43,7 +43,7 @@ export const ContactSection = () => {
       firstName: "",
       lastName: "",
       email: "",
-      subject: "Web Development",
+      subject: "General Inquiry",
       message: "",
     },
   });
@@ -52,7 +52,7 @@ export const ContactSection = () => {
     const { firstName, lastName, email, subject, message } = values;
     console.log(values);
 
-    const mailToLink = `mailto:leomirandadev@gmail.com?subject=${subject}&body=Hello I am ${firstName} ${lastName}, my Email is ${email}. %0D%0A${message}`;
+    const mailToLink = `mailto:hello@boostly.io?subject=${subject}&body=Hello I am ${firstName} ${lastName}, my Email is ${email}. %0D%0A${message}`;
 
     window.location.href = mailToLink;
   }
@@ -69,8 +69,8 @@ export const ContactSection = () => {
             <h2 className="text-3xl md:text-4xl font-bold">Connect With Us</h2>
           </div>
           <p className="mb-8 text-muted-foreground lg:w-5/6">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum
-            ipsam sint enim exercitationem ex autem corrupti quas tenetur
+            Have a question, need a demo, or want to explore a custom plan?
+            Fill out the form and our team will get back to you within 24 hours.
           </p>
 
           <div className="flex flex-col gap-4">
@@ -79,8 +79,7 @@ export const ContactSection = () => {
                 <Building2 />
                 <div className="font-bold">Find us</div>
               </div>
-
-              <div>742 Evergreen Terrace, Springfield, IL 62704</div>
+              <div>14 Innovation Drive, Suite 300, San Francisco, CA 94105</div>
             </div>
 
             <div>
@@ -88,28 +87,25 @@ export const ContactSection = () => {
                 <Phone />
                 <div className="font-bold">Call us</div>
               </div>
-
-              <div>+1 (619) 123-4567</div>
+              <div>+1 (415) 000-7890</div>
             </div>
 
             <div>
               <div className="flex gap-2 mb-1">
                 <Mail />
-                <div className="font-bold">Mail US</div>
+                <div className="font-bold">Mail us</div>
               </div>
-
-              <div>leomirandadev@gmail.com</div>
+              <div>hello@boostly.io</div>
             </div>
 
             <div>
               <div className="flex gap-2">
                 <Clock />
-                <div className="font-bold">Visit us</div>
+                <div className="font-bold">Support hours</div>
               </div>
-
               <div>
                 <div>Monday - Friday</div>
-                <div>8AM - 4PM</div>
+                <div>9AM - 6PM PST</div>
               </div>
             </div>
           </div>
@@ -131,7 +127,7 @@ export const ContactSection = () => {
                       <FormItem className="w-full">
                         <FormLabel>First Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="Leopoldo" {...field} />
+                          <Input placeholder="John" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -144,7 +140,7 @@ export const ContactSection = () => {
                       <FormItem className="w-full">
                         <FormLabel>Last Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="Miranda" {...field} />
+                          <Input placeholder="Smith" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -162,7 +158,7 @@ export const ContactSection = () => {
                         <FormControl>
                           <Input
                             type="email"
-                            placeholder="leomirandadev@gmail.com"
+                            placeholder="john@company.com"
                             {...field}
                           />
                         </FormControl>
@@ -189,18 +185,20 @@ export const ContactSection = () => {
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
-                            <SelectItem value="Web Development">
-                              Web Development
+                            <SelectItem value="General Inquiry">
+                              General Inquiry
                             </SelectItem>
-                            <SelectItem value="Mobile Development">
-                              Mobile Development
+                            <SelectItem value="Request a Demo">
+                              Request a Demo
                             </SelectItem>
-                            <SelectItem value="Figma Design">
-                              Figma Design
+                            <SelectItem value="Billing & Plans">
+                              Billing & Plans
                             </SelectItem>
-                            <SelectItem value="REST API">REST API</SelectItem>
-                            <SelectItem value="FullStack Project">
-                              FullStack Project
+                            <SelectItem value="Technical Support">
+                              Technical Support
+                            </SelectItem>
+                            <SelectItem value="Enterprise Sales">
+                              Enterprise Sales
                             </SelectItem>
                           </SelectContent>
                         </Select>
@@ -220,12 +218,11 @@ export const ContactSection = () => {
                         <FormControl>
                           <Textarea
                             rows={5}
-                            placeholder="Your message..."
+                            placeholder="Tell us how we can help..."
                             className="resize-none"
                             {...field}
                           />
                         </FormControl>
-
                         <FormMessage />
                       </FormItem>
                     )}

@@ -13,32 +13,33 @@ interface FAQProps {
 
 const FAQList: FAQProps[] = [
   {
-    question: "Is this template free?",
-    answer: "Yes. It is a free NextJS Shadcn template.",
+    question: "Is there a free plan available?",
+    answer:
+      "Yes! Boostly offers a free plan with no credit card required. You get access to core features including 1 project, basic analytics, and community support — perfect for getting started.",
     value: "item-1",
   },
   {
-    question: "Duis aute irure dolor in reprehenderit in voluptate velit?",
+    question: "Can I upgrade or downgrade my plan anytime?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint labore quidem quam consectetur sapiente, iste rerum reiciendis animi nihil nostrum sit quo, modi quod.",
+      "Absolutely. You can switch between Free, Premium, and Enterprise plans at any time from your account settings. Upgrades take effect immediately, and downgrades apply at the end of your billing cycle.",
     value: "item-2",
   },
   {
-    question:
-      "Lorem ipsum dolor sit amet Consectetur natus dolor minus quibusdam?",
+    question: "What integrations does Boostly support?",
     answer:
-      "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore qui nostrum reiciendis veritatis.",
+      "Boostly connects with 50+ tools including Slack, HubSpot, Mailchimp, Zapier, Google Analytics, ConvertKit, and more. New integrations are added every month based on community requests.",
     value: "item-3",
   },
   {
-    question: "Excepteur sint occaecat cupidata non proident sunt?",
-    answer: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    question: "Does Boostly support team collaboration?",
+    answer:
+      "Yes. Premium and Enterprise plans include multi-user workspaces with role-based permissions, so your whole team can work together without stepping on each other's toes.",
     value: "item-4",
   },
   {
-    question:
-      "Enim ad minim veniam, quis nostrud exercitation ullamco laboris?",
-    answer: "consectetur adipisicing elit. Sint labore.",
+    question: "Is my data safe and secure?",
+    answer:
+      "Security is our top priority. Boostly uses end-to-end encryption, SOC 2 compliant infrastructure, and daily backups. Enterprise plans also include SSO and advanced audit logs.",
     value: "item-5",
   },
 ];
@@ -62,7 +63,6 @@ export const FAQSection = () => {
             <AccordionTrigger className="text-left">
               {question}
             </AccordionTrigger>
-
             <AccordionContent>{answer}</AccordionContent>
           </AccordionItem>
         ))}

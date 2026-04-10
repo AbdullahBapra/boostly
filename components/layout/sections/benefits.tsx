@@ -13,25 +13,25 @@ const benefitList: BenefitsProps[] = [
     icon: "Blocks",
     title: "Build Brand Trust",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "A clean, professional dashboard your clients will love. Shareable reports and branded exports make you look like a pro from day one.",
   },
   {
     icon: "LineChart",
     title: "More Leads",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, natus consectetur.",
+      "Built-in lead capture forms, CRM sync, and smart follow-up sequences keep your pipeline full — on autopilot.",
   },
   {
     icon: "Wallet",
     title: "Higher Conversions",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus consectetur. A odio velit cum aliquam",
+      "A/B test your funnels, monitor click-through rates, and double down on what's working. Data-driven decisions made simple.",
   },
   {
     icon: "Sparkle",
     title: "Test Marketing Ideas",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "Launch campaigns in minutes and get real-time performance data — no developers, no delays, no guesswork.",
   },
 ];
 
@@ -46,9 +46,9 @@ export const BenefitsSection = () => {
             Your Shortcut to Success
           </h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non
-            ducimus reprehenderit architecto rerum similique facere odit
-            deleniti necessitatibus quo quae.
+            Stop juggling between multiple tools. Boostly brings automation,
+            analytics, and growth features into one powerful platform — so your
+            team can focus on building, not managing.
           </p>
         </div>
 
